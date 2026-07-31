@@ -1,0 +1,226 @@
+$date
+	Thu Jul 30 22:17:24 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_decoder $end
+$var wire 5 ! rs2 [4:0] $end
+$var wire 5 " rs1 [4:0] $end
+$var wire 1 # reg_write $end
+$var wire 5 $ rd [4:0] $end
+$var wire 1 % mem_write $end
+$var wire 1 & mem_to_reg $end
+$var wire 1 ' mem_read $end
+$var wire 1 ( jump $end
+$var wire 32 ) imm [31:0] $end
+$var wire 3 * funct3 [2:0] $end
+$var wire 1 + branch $end
+$var wire 1 , alu_src $end
+$var wire 4 - alu_op [3:0] $end
+$var reg 32 . instr [31:0] $end
+$scope module uut $end
+$var wire 32 / instr [31:0] $end
+$var wire 5 0 rs2 [4:0] $end
+$var wire 5 1 rs1 [4:0] $end
+$var wire 5 2 rd [4:0] $end
+$var wire 7 3 opcode [6:0] $end
+$var wire 7 4 funct7 [6:0] $end
+$var wire 3 5 funct3 [2:0] $end
+$var reg 4 6 alu_op [3:0] $end
+$var reg 1 , alu_src $end
+$var reg 1 + branch $end
+$var reg 32 7 imm [31:0] $end
+$var reg 1 ( jump $end
+$var reg 1 ' mem_read $end
+$var reg 1 & mem_to_reg $end
+$var reg 1 % mem_write $end
+$var reg 1 # reg_write $end
+$upscope $end
+$scope task check_signals $end
+$var reg 4 8 exp_alu_op [3:0] $end
+$var reg 1 9 exp_alu_src $end
+$var reg 1 : exp_branch $end
+$var reg 1 ; exp_jump $end
+$var reg 1 < exp_mem_read $end
+$var reg 1 = exp_mem_to_reg $end
+$var reg 1 > exp_mem_write $end
+$var reg 1 ? exp_reg_write $end
+$var reg 64 @ name [63:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b111100000110011001011000111100000110001001011000111100000110010 @
+1?
+0>
+0=
+0<
+0;
+0:
+09
+b0 8
+b0 7
+b0 6
+b0 5
+b0 4
+b110011 3
+b11 2
+b1 1
+b10 0
+b1000001000000110110011 /
+b1000001000000110110011 .
+b0 -
+0,
+0+
+b0 *
+b0 )
+0(
+0'
+0&
+0%
+b11 $
+1#
+b1 "
+b10 !
+$end
+#10000
+b1 -
+b1 6
+1#
+b100000 4
+b1 8
+b1000000001000001000000110110011 .
+b1000000001000001000000110110011 /
+#20000
+b10 )
+b10 7
+1,
+1#
+b0 -
+b0 6
+b0 "
+b0 1
+b1 $
+b1 2
+b10011 3
+b0 4
+b0 8
+19
+b111100000110001001011000111100000110000001011000011000100110000 @
+b1000000000000010010011 .
+b1000000000000010010011 /
+#31000
+1&
+1'
+b100 )
+b100 7
+1#
+1,
+b10 "
+b10 1
+b100 !
+b100 0
+b10 *
+b10 5
+b11 3
+1=
+1<
+b111100000110001001011000011010000101000011110000011001000101001 @
+b10000010010000010000011 .
+b10000010010000010000011 /
+#42000
+1%
+b1000 )
+b1000 7
+0&
+0'
+0#
+1,
+b1 "
+b1 1
+b10 !
+b10 0
+b1000 $
+b1000 2
+b100011 3
+0=
+1>
+0<
+0?
+b111100000110010001011000011100000101000011110000011000100101001 @
+b1000001010010000100011 .
+b1000001010010000100011 /
+#53000
+b1 -
+b1 6
+1+
+b0 )
+b0 7
+0%
+0,
+b0 $
+b0 2
+b0 *
+b0 5
+b1100011 3
+b1 8
+09
+1:
+0>
+b100010101010001001000000111100000110001001011000111100000110010 @
+b1000001000000001100011 .
+b1000001000000001100011 /
+#63000
+b11011110101011010000000000000000 )
+b11011110101011010000000000000000 7
+1,
+1#
+0+
+b1010 -
+b1010 6
+b11010 "
+b11010 1
+b1010 !
+b1010 0
+b1 $
+b1 2
+b110111 3
+b1101111 4
+b1010 8
+19
+0:
+1?
+b11000100101100001100000111100001000100010001010100000101000100 @
+b11011110101011010000000010110111 .
+b11011110101011010000000010110111 /
+#74000
+1(
+b1000000000000 )
+b1000000000000 7
+1#
+0,
+b0 -
+b0 6
+b0 "
+b0 1
+b0 !
+b0 0
+b1 *
+b1 5
+b1101111 3
+b0 4
+b0 8
+09
+1;
+b10010100100000101001100001000000111100000110001 @
+b1000011101111 .
+b1000011101111 /
+#94000
